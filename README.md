@@ -1,19 +1,21 @@
 # 🌸 Iris Flower Classification using Decision Tree
+<img width="1536" height="1024" alt="Iris Classification Decision Tree Infographic" src="https://github.com/user-attachments/assets/bf45c3ee-3483-4e16-a032-b16e515e18d9" />
 
 ## 📌 Overview
-
+![Iris Project Banner](images/iris_project_banner.png)
 This project demonstrates a complete **machine learning workflow** using the famous Iris dataset.
 It builds and evaluates **Decision Tree models (Gini & Entropy)**, performs data visualization, and predicts flower species.
 
 The goal is to classify iris flowers into:
-
+![Project Workflow](images/iris_workflow.png)
 * Setosa
 * Versicolor
 * Virginica
-
+![Iris Pairplot](images/iris_pairplot.png)
 based on their physical features and real variables.
 
 ## 📊 Dataset
+<img width="1212" height="706" alt="NpF3PV9XkEU1uX8Tyg4p9qhzRdLg_J8iEXSKgxGUmoJb9B7a2a8ntxC9InpYGk795MKXfAccG5FRPfhSWAKsycouXbH1_7lML8nFrmqnw544tVLv_DTo730DGaKmBIj23oJljq8JElu3Rvm8T91_T73zlakvTBCYDDvvdTUo_iNvU49WjtkmFte1aVTkdbw-" src="https://github.com/user-attachments/assets/b23745a5-0b9a-439e-9160-6a849e763dad" />
 
 * Source: Built-in dataset from Scikit-learn
 * Records: 150 samples
@@ -45,7 +47,7 @@ based on their physical features and real variables.
 from sklearn.datasets import load_iris
 iris = load_iris()
 ```
-
+![Confusion Matrix](images/iris_confusion_matrix.png)
 ### 2️⃣ Data Exploration
 
 * Checked dataset structure
@@ -61,7 +63,7 @@ iris = load_iris()
 ```python
 sns.pairplot(df, hue='species_name')
 ```
-
+![Decision Tree](images/iris_decision_tree.png)
 ### 4️⃣ Train-Test Split
 
 * Split data into training (80%) and testing (20%)
@@ -107,6 +109,7 @@ classification_report(y_test, y_pred)
 ```python
 sns.heatmap(cm, annot=True)
 ``
+![Prediction](images/iris_prediction.png)
 
 ### 8️⃣ Decision Tree Visualization
 
